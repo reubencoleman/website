@@ -62,3 +62,19 @@ a:focus-visible, button:focus-visible {
 }
 article img { max-width: 100%; height: auto; }
 article iframe { border: 0; }
+
+/* Hide the top navigation bar */
+div.myst-top-nav,
+header.myst-top-nav,
+nav[aria-label="Top Navigation"],
+.sticky.top-0.z-30 {
+  display: none !important;
+}
+
+/* Remove extra top padding/margin left behind by the header */
+main,
+.myst-main {
+  padding-top: 1.5rem !important;
+  margin-top: 0 !important;
+}
+
