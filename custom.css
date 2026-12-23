@@ -1,55 +1,64 @@
-.myst-fm-downloads-dropdown {
-  display: none !important;
+/* Keep the portfolio's navy palette on MyST pages and menus. */
+:root, html.dark {
+  --myst-color-bg: #1e3a5f;
+  --myst-color-bg-secondary: #162d4c;
+  --myst-color-surface: #223f65;
+  --myst-color-surface-hover: #2d507b;
+  --myst-color-text: #fff;
+  --myst-color-text-secondary: #e0ebfa;
+  --myst-color-text-tertiary: #c7d8ef;
+  --myst-color-prose-body: #fff;
+  --myst-color-link: #bae6fd;
+  --myst-color-link-hover: #fff;
+  --myst-color-link-underline: #8ac9ed;
+  --myst-color-primary: #bae6fd;
+  --myst-color-primary-hover: #fff;
+  --myst-color-active: #c0ebff;
+  --myst-color-active-bg: #2d507b;
+  --myst-color-active-surface: #2d507b;
+  --myst-color-accent-text: #c6eaff;
+  --myst-color-accent-surface: #2a4e76;
+  --myst-color-accent-surface-text: #fff;
+  --myst-color-border: #496889;
+  --myst-color-border-strong: #8bb0d3;
+  --myst-color-focus-outline: #f3ce86;
+  --myst-color-focus-ring: #f3ce86;
+  color-scheme: dark;
 }
 
-table td:first-child,
-table th:first-child {
-  white-space: nowrap;
+html.dark {
+  --myst-color-bg: #10243e;
+  --myst-color-bg-secondary: #0b1d33;
+  --myst-color-surface: #183454;
 }
 
-#giscus-comments {
-  max-width: 100% !important;
-  padding: 0 !important;
+html, body {
+  background: var(--myst-color-bg);
+  color: var(--myst-color-text);
+  font-family: Carlito, Calibri, "Segoe UI", Arial, sans-serif;
 }
 
-.giscus,
-.giscus-frame {
-  width: 100% !important;
+.myst-top-nav, .myst-primary-sidebar-nav {
+  background-color: var(--myst-color-bg-secondary);
 }
 
-#featured-projects + .myst-grid .myst-card-footer,
-#featured-projects + .myst-grid .myst-card-title {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding-left: 1rem !important;
-  padding-right: 1rem !important;
-  text-align: center !important;
-  white-space: nowrap;
+article p, article li {
+  font-size: 1.08rem;
+  line-height: 1.65;
 }
 
-#featured-projects + .myst-grid .myst-card-footer > *,
-#featured-projects + .myst-grid .myst-card-title > * {
-  text-align: center !important;
+article a.link {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: var(--myst-color-link);
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 
-#featured-projects + .myst-grid .myst-card-footer p,
-#featured-projects + .myst-grid .myst-card-footer strong {
-  margin: 0 auto;
+article a.link:hover { color: var(--myst-color-link-hover); }
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--myst-color-focus-outline);
+  outline-offset: 3px;
 }
-
-#posts ~ .myst-grid .myst-card-header,
-#posts ~ * .myst-grid .myst-card-header {
-  padding: 0.5rem !important;
-  border-bottom: none !important;
-  background: transparent !important;
-}
-
-#posts ~ .myst-grid .myst-card-header img,
-#posts ~ * .myst-grid .myst-card-header img {
-  display: block;
-  width: 100%;
-  margin: 0 !important;
-  border: 1px solid rgba(128, 128, 128, 0.3);
-  border-radius: 4px;
-}
+article img { max-width: 100%; height: auto; }
+article iframe { border: 0; }

@@ -1,51 +1,37 @@
 version: 1
 project:
   title: Reuben A. Coleman
-  # authors:
-  #   - name: Author Name
   copyright: '2026'
+  github: reubencoleman/website
   exclude:
     - _build
     - Thumbs.db
     - .DS_Store
     - '**.ipynb_checkpoints'
-    - generate_rss.py
-    - inject_comments.py
-    - rss.xml
-    - atom.xml
+    - README.md
+    - node_modules
+    - tools
+    - posts
+    - tags
+    - blog.md
     - CONDUCT.md
     - CONTRIBUTING.md
-    - README.md
-  github: opengeos/myst-website-template
-  thebe:
-    binder:
-      repo: opengeos/myst-website-template
-      provider: github
-      url: https://mybinder.org
-      ref: main
-  bibliography:
-    - pages/references.bib
   toc:
     - file: index.md
-    - title: About Me
+    - file: pages/about-me.md
+      title: About Me
+    - title: Work Examples
       children:
-        - file: pages/about-me.md
-    - title: WorkExamples
-      children:
-        - file: pages/work-examples.md
-    - title: Contact
-      children:
-        - file: pages/contact.md
+        - file: pages/featured.md
+        - title: All Work on Google Drive
+          url: https://drive.google.com/drive/folders/10ocskscDd0c6t6cJHmEj-4rsyUoxHLiX
+    - file: pages/recording-studio-photos.md
 
 site:
+  template: book-theme
   options:
-    logo: logo.png
-    logo_dark: logo.png
     favicon: fav.ico
     folders: true
     style: custom.css
-    # analytics_google: G-XXX
- 
-  template: book-theme
   parts:
     primary_sidebar_footer: ''

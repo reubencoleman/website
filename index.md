@@ -5,42 +5,25 @@ subtitle: Audio Engineer
 
 ## Introduction
 
-I am an audio engineer specializing in mixing for music and picture, music recording, dialogue diting and sound design.  I have increasing experience in Dolby Atmos and game audio.
+I am an audio engineer specializing in mixing for music and picture, music recording, dialogue editing, and sound design. I’m gaining experience in Dolby Atmos and game audio.
 
 ---
 
-## Featured Projects
-
-::::{grid} 2 2 4 4
-
-:::{card}
-:link: https://mystmd.org
-![mystmd](pages/images/myst.webp)
-+++
-**MyST Markdown**
+:::{iframe} https://www.youtube.com/embed/2FnxaWzIggk
+:width: 100%
+:title: Reuben A. Coleman’s audio engineering showreel
 :::
 
-:::{card}
-:link: https://jupyterbook.org
-![jupyter-book](pages/images/jupyter-book.webp)
-+++
-**Jupyter Book**
-:::
+[Watch the showreel on YouTube](https://www.youtube.com/watch?v=2FnxaWzIggk)
 
-:::{card}
-:link: https://jupyter.org
-![jupyter](pages/images/jupyter.webp)
-+++
-**Jupyter**
-:::
+[Featured Work](./pages/featured.md) · [Recording Studio Photos](./pages/recording-studio-photos.md) · [About Me](./pages/about-me.md)
 
-:::{card}
-:link: https://python.org
-![python](pages/images/python.webp)
-+++
-**Python**
-:::
+## LinkedIn
 
-::::
+[LinkedIn](https://linkedin.com)
 
 ---
+
+## Email
+
+[rcolenanaudioeng@gmail.com](mailto:rcolenanaudioeng@gmail.com)

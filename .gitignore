@@ -122,3 +122,9 @@ pages-*/images/
 
 # Private / local files
 private/
+
+# MyST portfolio
+node_modules/
+.DS_Store
+!pages/videos/rtc-cyberbrain-web.mp4
+!pages/videos/logo-sound-design.mp4
